@@ -1,0 +1,13 @@
+.root { -fx-background-color: #121212; -fx-font-size: 13px; }
+
+.cell {
+    -fx-fill: #2a2a2a;
+    -fx-stroke: #999;
+    -fx-stroke-width: 1;
+}
+
+.cell-ship { -fx-fill: #5a5a5a; -fx-stroke: #81c784; }
+.cell-hit  { -fx-fill: #ff5252; }
+.cell-miss { -fx-fill: #bdbdbd; }
+
+.label, .text { -fx-fill: #eee; }

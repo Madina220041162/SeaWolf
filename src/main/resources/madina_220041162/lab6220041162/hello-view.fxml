@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="madina_220041162.lab6220041162.HelloController"
+            prefWidth="760.0" prefHeight="1000.0"
+            onKeyPressed="#handleKeyPressed" focusTraversable="true"
+            style="-fx-background-color: black;">
+
+    <!-- Left side: two 10x10 boards stacked vertically -->
+    <center>
+        <VBox spacing="40.0" BorderPane.alignment="CENTER_LEFT" alignment="TOP_LEFT">
+            <padding>
+                <Insets top="20" right="0" bottom="20" left="20"/>
+            </padding>
+
+            <!-- TOP BOARD (enemy / firing board) -->
+            <GridPane fx:id="topBoard"
+                      prefWidth="420.0" prefHeight="420.0"
+                      gridLinesVisible="true"
+                      style="-fx-background-color: #d3d3d3; -fx-border-color: #000000;">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                </rowConstraints>
+                <padding>
+                    <Insets top="5" right="5" bottom="5" left="5"/>
+                </padding>
+            </GridPane>
+
+            <!-- BOTTOM BOARD (player / placement board) -->
+            <GridPane fx:id="bottomBoard"
+                      prefWidth="420.0" prefHeight="420.0"
+                      gridLinesVisible="true"
+                      style="-fx-background-color: #d3d3d3; -fx-border-color: #000000;">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                    <ColumnConstraints percentWidth="10"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                    <RowConstraints percentHeight="10"/>
+                </rowConstraints>
+                <padding>
+                    <Insets top="5" right="5" bottom="5" left="5"/>
+                </padding>
+            </GridPane>
+        </VBox>
+    </center>
+
+    <!-- Right side: controls & instructions -->
+    <right>
+        <VBox spacing="10.0" alignment="TOP_LEFT" BorderPane.alignment="TOP_RIGHT"
+              prefWidth="300.0" style="-fx-background-color: black;">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="CONTROLS" textFill="white">
+                <font>
+                    <Font name="System Bold" size="16"/>
+                </font>
+            </Label>
+
+            <Label fx:id="orientationLabel"
+                   text="Orientation: Vertical (press R to switch)" textFill="white"/>
+
+            <Separator />
+
+            <Label text="How to play:" textFill="white" />
+            <Label wrapText="true" textFill="white">
+                <text>
+                    <![CDATA[
+• Place 3 ships on the bottom board: sizes 3, 2, 1
+• Press R to toggle orientation (Vertical/Horizontal)
+• Click bottom board to place a ship
+• Click top board to fire once the game starts
+                    ]]>
+                </text>
+            </Label>
+        </VBox>
+    </right>
+
+</BorderPane>
